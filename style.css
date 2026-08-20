@@ -1,0 +1,24 @@
+body{
+    background: wheat;
+    color: rgb(9, 9, 9);
+}
+.container{
+    height: 80vh;
+    width: 100vh;
+}
+.jicontainer{
+    display: flex;
+    flex-direction: column;
+    border: 30px;
+    border-radius: 16px;
+}
+.jicontainer img{
+    height: 50%;
+    width: 350px;
+    margin: auto;
+
+}
+.jinja{
+    font-size: 30px;
+    opacity: 0.5;
+}
